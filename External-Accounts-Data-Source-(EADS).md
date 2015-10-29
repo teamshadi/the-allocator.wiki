@@ -61,3 +61,8 @@ It should return json of the following formats depending on the _type_ post abov
     * CRS_TIT: security price
     * acur: currency, e.g. EURO, EUR, USD, LBP
     * CRS_DEV_SYS: currency conversion rate (multiplicative)
+
+## If type=securities
+* array (key unspecific)
+    * TIT_COD: security unique identifier, should match with the OPE_TIT_COD from type=portfolios
+    * TIT_ID: ID to use with the external price data source
