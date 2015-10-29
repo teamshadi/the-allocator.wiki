@@ -48,3 +48,16 @@ It should return json of the following formats depending on the _type_ post abov
 * root
     * account ID
         * nav: Value of account NAV in USD. If _dd_ was passed, then this NAV corresponds to that date, otherwise, it should correspond to the current date
+        * cash: Only used when _dd_ is skipped, i.e. getting the cash for the current date
+
+## If type=portfolios
+* array (key unspecific)
+    * OPE_TIT_COD: security unique identifier
+    * qty: quantity held
+    * avgCost: average cost
+    * TIT_NOM: security name
+    * aid1: security class
+    * CRS_DAT: security price date, format YYYY/MM/DD
+    * CRS_TIT: security price
+    * acur: currency, e.g. EURO, EUR, USD, LBP
+    * CRS_DEV_SYS: currency conversion rate (multiplicative)
