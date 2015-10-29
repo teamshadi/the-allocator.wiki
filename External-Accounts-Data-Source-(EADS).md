@@ -39,12 +39,12 @@ It should return json of the following formats depending on the _type_ post abov
 
 ## If type=accountsAndBrokersRms
 * root
-** account ID
-*** entity: Name of account holder
-*** CLI_OPEN_DATE: Account opening date
-*** rm: Name of relationship manager
+ * account ID
+  * entity: Name of account holder
+  * CLI_OPEN_DATE: Account opening date
+  * rm: Name of relationship manager
 
 ## If type=nav
 * root
-** account ID
-*** nav: Value of account NAV in USD. If _dd_ was passed, then this NAV corresponds to that date, otherwise, it should correspond to the current date
+ * account ID
+  * nav: Value of account NAV in USD. If _dd_ was passed, then this NAV corresponds to that date, otherwise, it should correspond to the current date
