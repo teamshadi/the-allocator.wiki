@@ -1,30 +1,6 @@
 _The Allocator_ supports manual data entry and automatic data linking from external data sources in json format. This page lists the different sources and their detailed formats. All sources' endpoints are configurable in the _Back-End_ tab in _The Allocator_.
 
-# External Accounts Data Source (EADS)
-When adding a new account to the allocator, it is possible to link part of an account's information from an external source. To configure this, enter the URL of your endpoint in the _EADS url_ text-box in the _Back-End_ tab. To use it:
-* click on the _Accounts_ tab
-* click on _Add account_
-* select the checkbox _From EADS_ (or _From [EADS name])
-* type in the ID of your account
-* If the _EADS list of valid IDs_ is configured, you would see a list of possible IDs matching what you are typing in the _Account ID_ text box
-* If the _Account ID_ you entered is valid, _The Allocator_ starts filling the parts of the account information from the EADS
-* You'd be left with entering the initial investment of the account, and the strategy to which you wish to assign this account
-
-The endpoint for the EADS should accept a _POST_ with data fields:
-* _type_: can be one of: _accountsAndBrokersRms, nav, portfolios, securities_
-* _cid_: required if _type=accountsAndBrokersRms_. This is the account ID entered.
-* _sec_: required if _type=securities_. It is an array of security IDs for which ISINs need to be retrieved
-* _base_: required if _type in (accountsAndBrokersRms,nav,portfolios)_. Can be one of: Lebanon, Dubai
-* _cid(underscore)_: required if _type in (nav,portfolios)_
-* _format_: required if _type in (nav,portfolios)_. Can only be "json"
-* _dd_: required if _type=nav_. This is the date for the NAV of the account is retrieved. _The Allocator_ passes either the previous end-of-month date or the previous end-of-year date. For the current NAV, this field is skipped.
-
-It should return json of the following formats depending on the _type_ post above
-
-## type=accountsAndBrokersRms
-* root
-** 
-
+* [[External Accounts Data Source (EADS)]]
 # EADS list of valid IDs
 
 # External Prices Data Source (EPDS)
