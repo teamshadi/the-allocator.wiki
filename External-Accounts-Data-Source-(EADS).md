@@ -24,14 +24,15 @@ The endpoint for the EADS should accept a _POST_ with data fields:
 * _dd_: required if _type=nav_. This is the date for the NAV of the account is retrieved. _The Allocator_ passes either the previous end-of-month date or the previous end-of-year date. For the current NAV, this field is skipped.
 
 Here is a table showing which fields are required for which _type_
-| field \ type   | accountsAndBrokersRms | nav | portfolios | securities |
-|:---------------|:---------------------:|:---:|:----------:|:----------:|
-| cid            |        x              |     |            |            |
-| sec            |                       |     |            |      x     |
-| base           |        x              |  x  |     x      |            |
-| cid(underscore)|                       |  x  |     x      |            |
-| format         |                       |  x  |     x      |            |
-| dd             |                       |  x  |            |            |
+
+field \ type   | accountsAndBrokersRms | nav | portfolios | securities
+-------------- | --------------------- | --- | ---------- | ----------
+cid            |        x              |     |            |            
+sec            |                       |     |            |      x     
+base           |        x              |  x  |     x      |            
+cid(underscore)|                       |  x  |     x      |            
+format         |                       |  x  |     x      |            
+dd             |                       |  x  |            |            
 
 # End-point json output
 It should return json of the following formats depending on the _type_ post above
