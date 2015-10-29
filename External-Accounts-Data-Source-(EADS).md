@@ -1,4 +1,10 @@
-When adding a new account to the allocator, it is possible to link part of an account's information from an external source. To configure this, enter the URL of your endpoint in the _EADS url_ text-box in the _Back-End_ tab. To use it:
+When adding a new account to the allocator, it is possible to link part of an account's information from an external source. 
+
+# Configure
+To configure this, enter the URL of your endpoint in the _EADS url_ text-box in the _Back-End_ tab.
+
+# Usage
+To use it:
 * click on the _Accounts_ tab
 * click on _Add account_
 * select the checkbox _From EADS_ (or _From [EADS name])
@@ -7,6 +13,7 @@ When adding a new account to the allocator, it is possible to link part of an ac
 * If the _Account ID_ you entered is valid, _The Allocator_ starts filling the parts of the account information from the EADS
 * You'd be left with entering the initial investment of the account, and the strategy to which you wish to assign this account
 
+# Endpoint POST data input
 The endpoint for the EADS should accept a _POST_ with data fields:
 * _type_: can be one of: _accountsAndBrokersRms, nav, portfolios, securities_
 * _cid_: required if _type=accountsAndBrokersRms_. This is the account ID entered.
@@ -16,8 +23,9 @@ The endpoint for the EADS should accept a _POST_ with data fields:
 * _format_: required if _type in (nav,portfolios)_. Can only be "json"
 * _dd_: required if _type=nav_. This is the date for the NAV of the account is retrieved. _The Allocator_ passes either the previous end-of-month date or the previous end-of-year date. For the current NAV, this field is skipped.
 
+# End-point json output
 It should return json of the following formats depending on the _type_ post above
 
 ## type=accountsAndBrokersRms
 * root
-** 
+** ...
