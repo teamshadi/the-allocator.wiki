@@ -18,7 +18,7 @@ The endpoint for the EADS should accept a _POST_ with data fields:
 * _type_: can be one of: _accountsAndBrokersRms, nav, portfolios, securities, accounts_
 * _cid_: required if _type=accountsAndBrokersRms_. This is the account ID entered.
 * _sec_: required if _type=securities_. It is an array of security IDs for which ISINs need to be retrieved
-* _base_: required if _type in (accountsAndBrokersRms,nav,portfolios)_. Can be one of: Lebanon, Dubai
+* _base_: required if _type in (accountsAndBrokersRms,nav,portfolios,securities,accounts)_. Can be one of: Lebanon, Dubai
 * _cid(underscore)_: required if _type in (nav,portfolios)_
 * _format_: required if _type in (nav,portfolios)_. Can only be "json". This is really only needed if your _nav_ and _portfolios_ endpoints can return their results in a format other than json
 * _dd_: required if _type=nav_. This is the date for the NAV of the account is retrieved. _The Allocator_ passes either the previous end-of-month date or the previous end-of-year date. For the current NAV, this field is skipped.
@@ -30,7 +30,7 @@ field \ type   | accountsAndBrokersRms | nav | portfolios | securities | account
 -------------- | --------------------- | --- | ---------- | ---------- | --------
 cid            |        x              |     |            |            |           
 sec            |                       |     |            |      x     |            
-base           |        x              |  x  |     x      |            |            
+base           |        x              |  x  |     x      |      x     |     x      
 cid(underscore)|                       |  x  |     x      |            |            
 format         |                       |  x  |     x      |            |            
 dd             |                       |  x  |            |            |            
